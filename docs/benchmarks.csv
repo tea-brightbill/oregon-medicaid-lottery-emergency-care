@@ -1,0 +1,14 @@
+reference,metric,unit,estimate,se,decimals,se_decimals
+S7,coverage_control,proportion,0.151,,3,
+S7,coverage_design,proportion,0.247,0.006,3,3
+S2,coverage_baseline,proportion,0.246,0.006,3,3
+S6,pre_any_control,proportion,0.320,,3,
+S6,pre_any_diff,proportion,0.004,0.006,3,3
+S6,pre_count_control,visits,0.815,,3,
+S6,pre_count_diff,visits,0.002,0.027,3,3
+Table 2,any_control,proportion,0.345,,3,
+Table 2,count_control,visits,1.022,,3,
+S16,any_itt,proportion,0.01716,0.00592,5,5
+S16,count_itt,visits,0.101,0.029,3,3
+Table 2,any_iv,proportion,0.070,0.024,3,3
+Table 2,count_iv,visits,0.408,0.116,3,3

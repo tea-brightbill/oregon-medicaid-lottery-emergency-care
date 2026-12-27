@@ -1,0 +1,14 @@
+private/
+__pycache__/
+.venv/
+*.dta
+*.zip
+*.log
+*.db
+*.sqlite
+*.pyc
+.Rhistory
+.RData
+.env
+.DS_Store
+Thumbs.db

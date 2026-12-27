@@ -1,0 +1,17 @@
+"table","field","values","maximum_absolute_error","tolerance"
+"cap_effects.csv","estimate",48,7.105427357601e-15,1e-08
+"cap_effects.csv","cluster_se",48,3.5527136788005e-15,1e-08
+"cap_effects.csv","df",48,0,0
+"cap_effects.csv","t_pointwise",48,0,1e-10
+"cap_effects.csv","lower95",48,7.105427357601e-15,1e-08
+"cap_effects.csv","upper95",48,1.4210854715202e-14,1e-08
+"cap_effects.csv","family_size",12,0,0
+"cap_effects.csv","t_simultaneous",12,1.33226762955019e-15,1e-10
+"cap_effects.csv","lower_family95",12,2.1316282072803e-14,1e-08
+"cap_effects.csv","upper_family95",12,2.1316282072803e-14,1e-08
+"covariance_terms.csv","variance_first",12,0,1e-08
+"covariance_terms.csv","variance_repeat",12,2.8421709430404e-14,1e-08
+"covariance_terms.csv","cov_first_repeat",12,0,1e-08
+"covariance_terms.csv","variance_total",12,5.6843418860808e-14,1e-08
+"covariance_terms.csv","variance_gap",12,5.6843418860808e-14,1e-08
+"covariance_terms.csv","added_threshold_effect",12,0,1e-08

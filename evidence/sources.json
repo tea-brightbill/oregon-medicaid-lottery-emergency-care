@@ -1,0 +1,115 @@
+{
+  "distribution": {
+    "acquisition": "Official NBER public-use file retrieved in authenticated Edge session over HTTPS after owner's acceptance. Time denotes verified local inventory, not server creation.",
+    "utc": "2026-12-27T07:35:46.500482+00:00",
+    "sha256": "7f30dc04b675b2ea7e4e04ec406bc4d8d67311b02cbf7dc086e83c51605fa4f7",
+    "bytes": 13056879,
+    "url": "https://data.nber.org/oregon/oregon_puf/oregon_puf.zip",
+    "file_count": 114,
+    "selected": [
+      {
+        "member": "OHIE_Public_Use_Files/OHIE_Data/oregonhie_descriptive_vars.dta",
+        "bytes": 2557579,
+        "sha256": "bc6167f6afbc26c80a70586d5793e37d0981780eb3e3e3c412f2f9bf305f08e8"
+      },
+      {
+        "member": "OHIE_Public_Use_Files/OHIE_Data/oregonhie_ed_vars.dta",
+        "bytes": 8695792,
+        "sha256": "ac3af32d2a983c13780fbb55ef0bcb682059389912743903a23d3e79bf29e540"
+      },
+      {
+        "member": "OHIE_Public_Use_Files/OHIE_Data/oregonhie_stateprograms_vars.dta",
+        "bytes": 5331090,
+        "sha256": "cf0503b6a62358460d7bd3429de21ee7d1abc8b7bc5d659c38cb5cd4145465cf"
+      },
+      {
+        "member": "OHIE_Public_Use_Files/OHIE_Documentation/ohie_startguide.pdf",
+        "bytes": 119633,
+        "sha256": "a45b072a2300b896c7b38c964b686952db5600413090d266323b15aa051f2986"
+      },
+      {
+        "member": "OHIE_Public_Use_Files/OHIE_Documentation/ohie_userguide.pdf",
+        "bytes": 139588,
+        "sha256": "ec5069e1d353a24c9356f71bd28d9c4406590230f978be3d9857d132b28594ae"
+      },
+      {
+        "member": "OHIE_Public_Use_Files/OHIE_Documentation/oregonhie_descriptivevars_codebook.pdf",
+        "bytes": 46390,
+        "sha256": "da87a0eac7f5a5a7660675a963349b6d5400afda5d429c110c2467aaadb24c2b"
+      },
+      {
+        "member": "OHIE_Public_Use_Files/OHIE_Documentation/oregonhie_ed_codebook.pdf",
+        "bytes": 188623,
+        "sha256": "98dcb38386ed57ae5af771eed617badabd368efb790baea02425401e58f7ba50"
+      },
+      {
+        "member": "OHIE_Public_Use_Files/OHIE_Documentation/oregonhie_stateprograms_codebook.pdf",
+        "bytes": 75111,
+        "sha256": "f6da3edd5da89f628b5599c175e106ac175e0cf4f2e79a8f4e431ddcae0a8dff"
+      },
+      {
+        "member": "OHIE_Public_Use_Files/OHIE_Science_Replication_Code/censored_analyses.do",
+        "bytes": 8777,
+        "sha256": "d617052fa2e7751aabed9728498e9a8486da0f254d11112bef02338c5858eaac"
+      },
+      {
+        "member": "OHIE_Public_Use_Files/OHIE_Science_Replication_Code/oregonhie_science_replication.do",
+        "bytes": 31067,
+        "sha256": "9afd7e1881a408a41de0e89cfd05e06fd46fe74f650bae982dd9fdc47bdc83d0"
+      },
+      {
+        "member": "OHIE_Public_Use_Files/OHIE_Science_Replication_Code/Programs/ed_first_stage.do",
+        "bytes": 2491,
+        "sha256": "ef580e3e6ac78d15522edb1740f852c3d2cc212648060b2f60765d33d99a5ddc"
+      },
+      {
+        "member": "OHIE_Public_Use_Files/OHIE_Science_Replication_Code/Programs/ed_prepare_data.do",
+        "bytes": 12595,
+        "sha256": "02fe8e165dbdbedfab3a99efbfd0a0626b506e7cdb518a7e7141f0e3f9d40247"
+      },
+      {
+        "member": "OHIE_Public_Use_Files/OHIE_Science_Replication_Code/Programs/ed_tables_analysis.do",
+        "bytes": 12539,
+        "sha256": "72cad1a75c904a10c233048d6e9a7136d47b2e75c3cc558f4713a950199084fe"
+      }
+    ]
+  },
+  "references": [
+    {
+      "filename": "landing.html",
+      "url": "https://www.nber.org/research/data/oregon-health-insurance-experiment-data",
+      "final_url": "https://www.nber.org/research/data/oregon-health-insurance-experiment-data",
+      "utc": "2026-12-27T07:22:36.519337+00:00",
+      "bytes": 83780,
+      "sha256": "d1fbd786ff28237a6e068d5f37d3d8776b7c34374e8d73afe2e79690a361698e",
+      "last_modified": null
+    },
+    {
+      "filename": "plan.pdf",
+      "url": "https://www.nber.org/sites/default/files/2020-02/analysis-plan-emegency-department-2013-03-06.pdf",
+      "final_url": "https://www.nber.org/sites/default/files/2020-02/analysis-plan-emegency-department-2013-03-06.pdf",
+      "utc": "2026-12-27T07:22:36.917143+00:00",
+      "bytes": 1159147,
+      "sha256": "5262fe3ea89c9a839899ac8836258656b8fc5fc6ec4d5a6ffc14b1a4101049ce",
+      "last_modified": "Fri, 20 Mar 2020 16:29:14 GMT"
+    },
+    {
+      "filename": "appendix.pdf",
+      "url": "https://economics.mit.edu/sites/default/files/2022-12/OHIE_Science_2014_Supplemental%20Appendix.pdf",
+      "final_url": "https://economics.mit.edu/sites/default/files/2022-12/OHIE_Science_2014_Supplemental%20Appendix.pdf",
+      "utc": "2026-12-27T07:22:37.310244+00:00",
+      "bytes": 1813030,
+      "sha256": "428a9cc9c6eb2858f43a80561ffb1492f27040a77cc960f9506c77685fa9c4b7",
+      "last_modified": "Fri, 09 Dec 2022 14:22:21 GMT"
+    },
+    {
+      "filename": "paper.pdf",
+      "url": "https://pup-assets.s3.amazonaws.com/public/resources/9780691152844/Taubman-Reading-2-263.full_.pdf",
+      "final_url": "https://pup-assets.s3.amazonaws.com/public/resources/9780691152844/Taubman-Reading-2-263.full_.pdf",
+      "utc": "2026-12-27T07:22:37.648859+00:00",
+      "bytes": 158302,
+      "sha256": "31c6c26de6b7abfc1d2426dcfe5a0509f9d057fdaa5d53a5310f6d0a8b23e620",
+      "last_modified": "Fri, 19 Apr 2024 16:17:22 GMT"
+    }
+  ]
+}

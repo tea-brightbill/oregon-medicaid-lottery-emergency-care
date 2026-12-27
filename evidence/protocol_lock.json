@@ -1,0 +1,10 @@
+{
+  "utc": "2026-12-27T07:38:18.591961+00:00",
+  "scope": "Local retrospective protocol, after pooled feasibility and before computing any new arm-specific outcomes or model contrasts. Published results known.",
+  "sha256": {
+    "docs/Protocol.md": "db9cbd4007c45eab51eed2e233a646a7630b697146226a025e181444217d5284",
+    "docs/benchmarks.csv": "780779161e499198df9d1777ebbbbac62205afdc7280d586821569f1c8a76c2d",
+    "docs/Sources.md": "7f0c67f9039ed46912db9be97e738e337b61a83d6693c876cc0f73297b82a2bf",
+    "evidence/sources.json": "a61287a00e1786408107738f5752304f0a544f3d4660753910018f29ad1e5ca7"
+  }
+}

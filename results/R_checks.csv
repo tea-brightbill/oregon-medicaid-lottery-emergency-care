@@ -1,0 +1,27 @@
+"test","values","max_error","tolerance"
+"cohort checks",6,0,0
+"any replication fit",6,1.00752739484733e-14,1e-08
+"count replication fit",6,5.73430192218893e-14,1e-08
+"observed replication fit",6,2.95596880306448e-14,1e-08
+"coarsening stress",3,1.52100554373646e-14,1e-08
+"balance estimates",7,1.16100268288122e-10,1e-08
+"balance standard errors",7,8.46545056276682e-15,1e-08
+"balance Wald",1,1.64083857612241e-10,1e-08
+"arm totals 0",5,0,0
+"arm totals 1",5,0,0
+"adjusted offer",15,2.21211937656562e-14,1e-08
+"adjusted SE",15,5.26662047306559e-15,1e-08
+"adjusted limits",30,2.42583730880597e-14,1e-08
+"adjusted full covariance",49,8.34835672813838e-17,1e-08
+"adjusted IV effects",14,1.88182802673964e-14,1e-08
+"adjusted IV standard errors",14,4.85722573273506e-16,1e-08
+"design offer",15,4.8017145815038e-14,1e-08
+"design SE",15,4.53109771925142e-15,1e-08
+"design limits",30,4.91273688396632e-14,1e-08
+"design full covariance",49,3.03359767861444e-16,1e-08
+"design IV effects",14,1.25177646026486e-14,1e-08
+"design IV standard errors",14,4.71844785465692e-16,1e-08
+"person_share offer",15,1.46549439250521e-14,1e-08
+"person_share SE",15,3.86496390447633e-15,1e-08
+"person_share limits",30,1.50435219836709e-14,1e-08
+"person_share full covariance",49,2.64328489651966e-16,1e-08
